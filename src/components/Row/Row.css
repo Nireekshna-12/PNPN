@@ -1,0 +1,72 @@
+.row {
+  color: white;
+  margin-left: 30px;
+  margin-top: 40px;
+}
+
+.row__title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.row__wrapper {
+  position: relative;
+}
+.row__posters {
+  display: flex;
+  gap: 30px;
+  overflow-x: scroll;
+  padding: 30px 0 50px;
+}
+
+.row__posters::-webkit-scrollbar {
+  display: none;
+}
+.poster__container {
+  position: relative;
+  min-width: 200px;
+}
+.row__poster {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.35s ease;
+}
+
+.row__poster:hover {
+  transform: scale(1.08);
+}
+.front__number {
+  position: absolute;
+  bottom: -35px;
+  left: -25px;
+  font-size: 180px;
+  font-weight: 900;
+  line-height: 1;
+  color: black;
+  -webkit-text-stroke: 4px #5a5a5a;
+  z-index: 5;
+  pointer-events: none;
+}
+.row__arrow {
+  position: absolute;
+  top: 45%;
+  z-index: 20;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 12px;
+  cursor: pointer;
+  display: none;
+}
+.row__wrapper:hover .row__arrow {
+  display: block;
+}
+.row__arrow.left {
+  left: 0;
+}
+.row__arrow.right {
+  right: 0;
+}

@@ -1,0 +1,64 @@
+.reasons-section {
+  background-color: #000;
+  padding: 80px 60px;
+  color: #fff;
+}
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.reason-card {
+  position: relative;
+  background: linear-gradient(135deg, #1c2a4a, #141832);
+  border-radius: 18px;
+  padding: 30px 24px 90px;
+  min-height: 280px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+.reason-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.65);
+}
+.reason-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.reason-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #d1d1d1;
+}
+.reason-icon {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-size: 42px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 14px;
+  border-radius: 50%;
+  transition: transform 0.35s ease;
+}
+.reason-card:hover .reason-icon {
+  transform: scale(1.15);
+}
+@media (max-width: 1024px) {
+  .reasons-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+  .reasons-section {
+    padding: 60px 20px;
+  }
+}
